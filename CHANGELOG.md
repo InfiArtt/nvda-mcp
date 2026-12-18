@@ -8,6 +8,11 @@ install them together.
 
 ## [Unreleased]
 
+### Changed
+
+- The MCP Access relay is open source at [InfiArtt/mcp-access-relay](https://github.com/InfiArtt/mcp-access-relay);
+  the README says how to run your own and point both computers at it.
+
 ## [1.5.0] - 2026-11-14
 
 What is new, in short: MCP Access is harder to misuse. The person being helped can no longer get the
