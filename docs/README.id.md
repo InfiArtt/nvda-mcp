@@ -211,6 +211,16 @@ tergantung asisten Anda:
 - **Setiap sambungan dan aksi dicatat** di catatan aksi komputer Anda.
 - Jangan pernah memberi tahu kata sandi kepada penolong, dan tutup jendela pribadi sebelum berbagi.
 
+### Relay
+
+Relay-nya open source: [InfiArtt/mcp-access-relay](https://github.com/InfiArtt/mcp-access-relay). README-nya
+menjelaskan apa yang bisa dan tidak bisa dilihat relay, dan cara menjalankan relay sendiri di Linux, Windows,
+macOS, atau BSD, misalnya untuk sebuah organisasi atau sekelompok teman. Kedua komputer lalu harus memakainya:
+
+- Komputer yang dibantu: **Alamat relay MCP Access** di pengaturan NVDA MCP.
+- Penolong: variabel lingkungan `NVDA_MCP_ACCESS_RELAY`, yang diatur sebelum asisten AI-nya menjalankan
+  `nvda-mcp`.
+
 ## Keamanan
 
 Membaca selalu diizinkan. Semua yang bertindak di komputer Anda **mati sampai Anda menyalakannya**:

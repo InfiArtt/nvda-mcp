@@ -196,6 +196,16 @@ person you help does not start a turn by itself, so how soon it is answered depe
 - **Every connection and action is written** to the action log on your computer.
 - Never tell a helper a password, and close private windows before you share.
 
+### The relay
+
+The relay is open source: [InfiArtt/mcp-access-relay](https://github.com/InfiArtt/mcp-access-relay). Its
+README says what it can and cannot see, and how to run your own on Linux, Windows, macOS or the BSDs, for
+example for an organisation or a group of friends. Both computers must then use it:
+
+- The computer being helped: **MCP Access relay address** in NVDA MCP's settings.
+- The helper: the environment variable `NVDA_MCP_ACCESS_RELAY`, set before their AI assistant starts
+  `nvda-mcp`.
+
 ## Safety
 
 Reading is always allowed. Everything that acts on your computer is **off until you turn it on**:
